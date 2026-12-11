@@ -216,16 +216,16 @@ export default function Hero({ onPrimaryCtaClick, onSecondaryCtaClick }: HeroPro
 
         {/* Image (left, bleeds to screen edge) + vertically-stacked stats (right) */}
         <div className="flex flex-row items-stretch mt-3">
-          <div className="w-[62%] relative h-[380px] sm:h-[440px] overflow-hidden shrink-0 bg-neutral-50">
+          <div className="w-[62%] relative h-[380px] sm:h-[440px] overflow-hidden shrink-0">
             <img
               src={c.image}
               alt="Athlete performing an explosive calisthenics bar exercise"
               referrerPolicy="no-referrer"
-              className="relative w-full h-full object-cover object-center"
+              className="relative w-full h-full object-contain object-center lg:object-cover"
             />
           </div>
 
-          <div className="flex-1 flex flex-col justify-center gap-4 sm:gap-5 pl-4 pr-5 min-w-0">
+          <div className="flex-1 h-[380px] sm:h-[440px] flex flex-col justify-center gap-4 sm:gap-5 pl-4 pr-5 min-w-0">
             {c.stats.map((stat, idx) => {
               const Icon = StatIconMap[stat.icon];
               const isLast = idx === c.stats.length - 1;
@@ -323,7 +323,7 @@ export default function Hero({ onPrimaryCtaClick, onSecondaryCtaClick }: HeroPro
         </div> */}
 
         <div className="max-w-[1600px] mx-auto grid grid-cols-12 items-stretch">
-          <div className="relative col-span-5 h-auto min-h-[560px] overflow-hidden bg-neutral-50 pl-6">
+          <div className="relative col-span-5 h-auto min-h-[560px] overflow-hidden pl-6">
             <span
               aria-hidden="true"
               className="block absolute -left-16 top-1/2 -translate-y-1/2 -rotate-90 origin-center font-display text-[8rem] xl:text-[10rem] text-neutral-100 tracking-tight select-none whitespace-nowrap"
