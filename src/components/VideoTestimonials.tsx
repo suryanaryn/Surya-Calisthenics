@@ -37,6 +37,13 @@ const DEFAULT_VIDEO_TESTIMONIALS = {
       statSubtext: 'Age 22',
       desc: 'Demonstrating solid front lever control and explosive muscle-up strength after consistent progressions.'
     },
+     {
+      athlete: 'Nandha',
+      videoId: 'xZT2HZu7l5g',
+      statHeadline: 'Complete Progress',
+      statSubtext: 'age 22',
+      desc: 'Restoring overhead movement quality and smooth press patterns through mobility-focused training.'
+    },
     {
       athlete: 'Sudarson',
       badge: 'FROG STAND',
@@ -127,6 +134,21 @@ const DEFAULT_VIDEO_TESTIMONIALS = {
       weekLabel: 'PROGRESS • HANDSTAND',
       statHeadline: 'PROGRESS • L-SIT',
       statSubtext: 'age 33',
+      desc: 'Restoring overhead movement quality and smooth press patterns through mobility-focused training.'
+    },
+     {
+      athlete: 'Online Student',
+      badge: 'FL hold',
+      videoId: 'v7eXKSneX8I',
+      statHeadline: 'FL hold',
+      statSubtext: 'age 28',
+      desc: 'Restoring overhead movement quality and smooth press patterns through mobility-focused training.'
+    },
+     {
+      athlete: 'Offline student',
+      videoId: 'gmxChVICCW0',
+      statHeadline: 'Planche Press',
+      statSubtext: 'age 22',
       desc: 'Restoring overhead movement quality and smooth press patterns through mobility-focused training.'
     }
   ]
